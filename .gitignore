@@ -1,0 +1,8 @@
+# hardware-configuration.nix is machine-specific; keep it out of version control
+hardware-configuration.nix
+hosts/*/hardware-configuration.nix
+
+# Nix build artifacts
+result
+result-*
+.direnv
